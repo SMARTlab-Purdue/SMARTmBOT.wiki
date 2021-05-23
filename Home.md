@@ -1,4 +1,4 @@
-Welcome to the SMARTmBOT wiki!
+### Welcome to the SMARTmBOT wiki!
 
 ![smartlab_github_image](https://github.itap.purdue.edu/ByungcheolMinGroup/SMARTmBOT/blob/master/media/SMARTmBOT_GitHub.jpg)
 
