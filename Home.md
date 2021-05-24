@@ -3,9 +3,7 @@
 [![SMARTmBOT](https://yt-embed.herokuapp.com/embed?v=cn3vcqFgf90)](https://www.youtube.com/watch?v=cn3vcqFgf90 "SMARTmBOT")
 
 
-This wiki is to introduce an opensource-based mobile robot platform, called SMARTmBOT (v2021). The platform supports a new Robot Operating System 2 (ROS2) on Raspberry Pi 4. Moreover, this repository provides all design files and source codes to build the SMARTmBOT. 
-
-You can easily develop the mobile robot platform if you carefully follow the tutorials available in this repository. If you have any issues and find errors, please let us know. We will update them as soon as possible.
+This wiki is to introduce how to build an opensource-based mobile robot platform, called SMARTmBOT (v2021). The platform supports a new Robot Operating System 2 (ROS2) on Raspberry Pi 4. In order for researchers to easily build the platform, we explained all source and design files with videos or images, so researchers can easily build the platform if they carefully follow the tutorials available in this repository. If you have any issues and find errors, please contact us. We will update them as soon as possible.
 
 Please refer to our [Wiki page](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki) for detailed tutorials, and also you can find it out from a [SMARTmBOT's manual PDF](https://github.com/SMARTlab-Purdue/SMARTmBOT/blob/main/Documents/SMARTmBOT_Manual.pdf). 
 
