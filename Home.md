@@ -10,11 +10,6 @@ You can easily develop the mobile robot platform if you carefully follow the tut
 Please refer to our [Wiki page](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki) for detailed tutorials, and also you can find it out from a [SMARTmBOT's manual PDF](https://github.com/SMARTlab-Purdue/SMARTmBOT/blob/main/Documents/SMARTmBOT_Manual.pdf). 
 
 
-[![SMARTmBOT](https://yt-embed.herokuapp.com/embed?v=cn3vcqFgf90)](https://www.youtube.com/watch?v=cn3vcqFgf90 "SMARTmBOT")
-
-
-
-
 ## Contributors
 Contributors are with [SMART Lab](http://www.smart-laboratory.org/index.html), Department of Computer and Information Technology, Purdue University, West Lafayette, IN 47907, USA;<br />
 
