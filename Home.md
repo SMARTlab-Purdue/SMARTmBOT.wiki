@@ -3,13 +3,14 @@
 [![SMARTmBOT](https://yt-embed.herokuapp.com/embed?v=cn3vcqFgf90)](https://youtu.be/cn3vcqFgf90 "SMARTmBOT")
 
 
-This wiki is to introduce how to build an opensource-based mobile robot platform, called SMARTmBOT (v2021). The platform supports a new Robot Operating System 2 (ROS2) on Raspberry Pi 4. In order for researchers to easily build the platform, we explained all source and design files with videos or images, so researchers can easily build the platform if they carefully follow the tutorials available in this repository. If you have any issues and find errors, please contact us. We will update them as soon as possible.
+The purpose of this wiki is to introduce how to build a new, flexible, scalable, and fully opensource mobile robot platform, called SMARTmBOT (v2021). We provide you with a guide, and all design files and source codes along with images or video demos so that you can build SMARTmBOT it by yourself. We expect that SMARTmbOT can be useful for studying the basics of robotics, especially mobile robotics. It can also be used to study advanced topics such as swarm robotics.
 
-Please refer to our [Wiki page](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki) for detailed tutorials, and also you can find it out from a [SMARTmBOT's manual PDF](https://github.com/SMARTlab-Purdue/SMARTmBOT/blob/main/Documents/SMARTmBOT_Manual.pdf). 
+Please refer to our [Wiki page](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki) for detailed tutorials. You can also read the tutorials in pdf at [SMARTmBOT's manual PDF](https://github.com/SMARTlab-Purdue/SMARTmBOT/blob/main/Documents/SMARTmBOT_Manual.pdf). 
 
+If you have any questions or find any issues on SMARTmBOT, please feel free to contact us. We will fix and update them as soon as possible.
 
 ## Contributors
-Contributors are with [SMART Lab](http://www.smart-laboratory.org/index.html), Department of Computer and Information Technology, Purdue University, West Lafayette, IN 47907, USA;<br />
+All of the contributors are with [SMART Lab](http://www.smart-laboratory.org/index.html), Department of Computer and Information Technology, Purdue University, West Lafayette, IN 47907, USA;<br />
 
 <table>
   <tr>
