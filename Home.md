@@ -1,7 +1,7 @@
 # Welcome to the SMARTmBOT wiki!
 
 
-The purpose of this wiki is to introduce how to build a new, flexible, scalable, and fully opensource mobile robot platform, called SMARTmBOT (v2021). We provide you with a guide, and all design files and source codes along with images or video demos so that you can build SMARTmBOT it by yourself. We expect that SMARTmbOT can be useful for studying the basics of robotics, especially mobile robotics. It can also be used to study advanced topics such as swarm robotics.
+The purpose of this wiki is to introduce how to build a new, flexible, scalable, and fully opensource mobile robot platform, called SMARTmBOT (v2021). This wiki provides a detailed tutorial along with images or video demos so that you can follow the tutorial to build SMARTmBOT by yourself. 
 
 The contents of this wiki are as follows:
 
