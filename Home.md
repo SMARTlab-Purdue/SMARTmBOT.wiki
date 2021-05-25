@@ -1,13 +1,16 @@
 # Welcome to the SMARTmBOT wiki!
 
 
-The purpose of this wiki is to introduce how to build a new, flexible, scalable, and fully opensource mobile robot platform, called SMARTmBOT (v2021). This wiki provides a detailed tutorial along with images or video demos so that you can follow the tutorial to build SMARTmBOT by yourself. 
+The purpose of this wiki is to provide a detailed tutorial along with images or video demos so that you can follow the tutorial to build SMARTmBOT by yourself. 
 
 The contents of this wiki are as follows:
 
 (1) [Basic ROS2 Example](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/1.-Basic-ROS2-Example)
+
 (2) [Build SMARTmBOT (Hardware)](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/2.-Build-SMARTmBOT-(Hardware))
+
 (3) [Build SMARTmBOT (Software)](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/3.-Build-SMARTmBOT-(Software))
+
 (4) [SMARTmBOT Examples](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/4.-SMARTmBOT-Examples)
 
 ## Contributors
