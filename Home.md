@@ -15,6 +15,9 @@ The content of this wiki is as follows:
 
 You can also read the [SMARTmBOT's guide](https://github.com/SMARTlab-Purdue/SMARTmBOT/blob/main/Documents/SMARTmBOT_Manual.pdf) in PDF, and watch a full demo video of the SMARTmBOT at <https://youtu.be/cn3vcqFgf90>.
 
+[<img src="https://github.com/SMARTlab-Purdue/SMARTmBOT/blob/main/media/wiki/SMARTmBOT_youtube_image.png" width="600">
+](https://www.youtube.com/watch?v=cn3vcqFgf90)
+
 ## Contact
 If you have any questions or find any issues on SMARTmBOT, please feel free to contact us. We will fix and update them as soon as possible.
 
