@@ -6,13 +6,13 @@ The purpose of this wiki is to provide a detailed tutorial with an image or vide
 
 The contents of this wiki are as follows:
 
-(1) [Basic ROS2 Example](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/1.-Basic-ROS2-Example)
+1. [Basic ROS2 Example](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/1.-Basic-ROS2-Example)
 
-(2) [Build SMARTmBOT (Hardware)](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/2.-Build-SMARTmBOT-(Hardware))
+2. [Build SMARTmBOT (Hardware)](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/2.-Build-SMARTmBOT-(Hardware))
 
-(3) [Build SMARTmBOT (Software)](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/3.-Build-SMARTmBOT-(Software))
+3. [Build SMARTmBOT (Software)](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/3.-Build-SMARTmBOT-(Software))
 
-(4) [SMARTmBOT Examples](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/4.-SMARTmBOT-Examples)
+4. [SMARTmBOT Examples](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/4.-SMARTmBOT-Examples)
 
 ## Contributors
 All of the contributors are with [SMART Lab](http://www.smart-laboratory.org/index.html), Department of Computer and Information Technology, Purdue University, West Lafayette, IN 47907, USA.<br />
