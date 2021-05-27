@@ -1,4 +1,4 @@
-# Welcome to the SMARTmBOT wiki!
+## Welcome to the SMARTmBOT wiki!
 
 
 The purpose of this wiki is to provide a detailed tutorial with an image or video demo to help you follow this tutorial and build your own SMARTmBOT.
@@ -15,10 +15,10 @@ The content of this wiki is as follows:
 
 You can also read the [SMARTmBOT's guide](https://github.com/SMARTlab-Purdue/SMARTmBOT/blob/main/Documents/SMARTmBOT_Manual.pdf) in PDF, and watch a full demo video of the SMARTmBOT at <https://youtu.be/cn3vcqFgf90>.
 
-# Contact
+## Contact
 If you have any questions or find any issues on SMARTmBOT, please feel free to contact us. We will fix and update them as soon as possible.
 
-# Contributors
+## Contributors
 All of the contributors are with [SMART Lab](http://www.smart-laboratory.org/index.html), Department of Computer and Information Technology, Purdue University, West Lafayette, IN 47907, USA.<br />
 
 <table>
@@ -45,7 +45,7 @@ All of the contributors are with [SMART Lab](http://www.smart-laboratory.org/ind
 </table>
 
 
-# Acknowledgement
+## Acknowledgement
 
 This material is based upon work supported by the National Science Foundation under [Grant No. IIS-1846221](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1846221&HistoricalAwards=false&_ga=2.259294090.1882798323.1621529444-1742909408.1612301322). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation.
 
