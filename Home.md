@@ -3,7 +3,6 @@
 
 The purpose of this wiki is to provide a detailed tutorial with an image or video demo to help you follow this tutorial and build your own SMARTmBOT.
 
-
 The content of this wiki is as follows:
 
 1. [Basic ROS2 Example](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/1.-Basic-ROS2-Example)
@@ -14,7 +13,9 @@ The content of this wiki is as follows:
 
 4. [SMARTmBOT Examples](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/4.-SMARTmBOT-Examples)
 
-## Contributors
+You can also read the [SMARTmBOT's guide](https://github.com/SMARTlab-Purdue/SMARTmBOT/blob/main/Documents/SMARTmBOT_Manual.pdf) in PDF, and watch a full demo video of the SMARTmBOT at <https://youtu.be/cn3vcqFgf90>.
+
+# Contributors
 All of the contributors are with [SMART Lab](http://www.smart-laboratory.org/index.html), Department of Computer and Information Technology, Purdue University, West Lafayette, IN 47907, USA.<br />
 
 <table>
@@ -41,7 +42,7 @@ All of the contributors are with [SMART Lab](http://www.smart-laboratory.org/ind
 </table>
 
 
-## Acknowledgement
+# Acknowledgement
 
 This material is based upon work supported by the National Science Foundation under [Grant No. IIS-1846221](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1846221&HistoricalAwards=false&_ga=2.259294090.1882798323.1621529444-1742909408.1612301322). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation.
 
