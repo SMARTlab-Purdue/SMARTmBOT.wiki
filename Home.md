@@ -4,7 +4,7 @@
 The purpose of this wiki is to provide a detailed tutorial with an image or video demo to help you follow this tutorial and build your own SMARTmBOT.
 
 
-The contents of this wiki are as follows:
+The content of this wiki is as follows:
 
 1. [Basic ROS2 Example](https://github.com/SMARTlab-Purdue/SMARTmBOT/wiki/1.-Basic-ROS2-Example)
 
