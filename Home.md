@@ -1,7 +1,7 @@
 ## Welcome to the SMARTmBOT wiki!
 
 
-The purpose of this wiki is to provide a detailed tutorial with an image or video demo to help you follow this tutorial and build your own SMARTmBOT.
+The purpose of this wiki is to provide a detailed tutorial with an image or video demo to help you follow this tutorial to build your own SMARTmBOT with off-the-shelf components and also to alter functionalities according to your needs.
 
 The content of this wiki is as follows:
 
