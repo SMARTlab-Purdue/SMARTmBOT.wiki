@@ -15,6 +15,9 @@ The content of this wiki is as follows:
 
 You can also read the [SMARTmBOT's guide](https://github.com/SMARTlab-Purdue/SMARTmBOT/blob/main/Documents/SMARTmBOT_Manual.pdf) in PDF, and watch a full demo video of the SMARTmBOT at <https://youtu.be/cn3vcqFgf90>.
 
+# Contact
+If you have any questions or find any issues on SMARTmBOT, please feel free to contact us. We will fix and update them as soon as possible.
+
 # Contributors
 All of the contributors are with [SMART Lab](http://www.smart-laboratory.org/index.html), Department of Computer and Information Technology, Purdue University, West Lafayette, IN 47907, USA.<br />
 
